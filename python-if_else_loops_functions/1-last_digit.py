@@ -1,7 +1,8 @@
 #!/usr/bin/python3
 import random
+import math
 number = random.randint(-10000, 10000)
-new = number%10
+new = abs(number)%10
 if new > 5:
     print(f"Last digit of {number} is {new} and is greater than 5")
 elif new==0:
