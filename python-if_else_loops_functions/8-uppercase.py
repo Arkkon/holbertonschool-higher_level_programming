@@ -7,7 +7,3 @@ def uppercase(word):
         else:
             ll.append(i)
     print("{}".format("".join(ll)))
-
-
-uppercase("best")
-uppercase("Best School 98 Battery street")
