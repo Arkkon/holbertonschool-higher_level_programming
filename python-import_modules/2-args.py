@@ -12,6 +12,6 @@ if __name__ == "__main__":
         print("{}: {}".format(1, argv[0]))
 
     else:
-        print("{} arguments".format(say))
+        print("{} arguments:".format(say))
         for i in range(0, len(argv)):
             print("{}: {}".format(i + 1, argv[i]))
