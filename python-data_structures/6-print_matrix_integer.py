@@ -5,5 +5,5 @@ def print_matrix_integer(matrix = []):
     else:
         for row in matrix:      
             for number in row:
-                print(number, end=' ')
+                print("{:d}".format(), end=' ')
             print()
