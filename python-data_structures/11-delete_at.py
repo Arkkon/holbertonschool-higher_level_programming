@@ -1,7 +1,7 @@
 #!/usr/bin/python3
 def delete_at(my_list, idx):
     a = []
-    b = my_list.copy()
+    b = my_list
 
     if idx < 0 or idx >= len(b):
         return my_list
