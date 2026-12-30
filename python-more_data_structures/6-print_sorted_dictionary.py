@@ -3,6 +3,3 @@
 def print_sorted_dictionary(dict):
     for keys in sorted(dict):
         print("{}: {}".format(keys, dict[keys]))
-
-a_dictionary = { 'language': "C", 'Number': 89, 'track': "Low level", 'ids': [1, 2, 3] }
-print_sorted_dictionary(a_dictionary)
