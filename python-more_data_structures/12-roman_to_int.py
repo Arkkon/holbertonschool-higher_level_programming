@@ -1,5 +1,7 @@
 #!/usr/bin/python3
 def roman_to_int(roman_number):
+    if not isinstance(roman_number, str):
+        return 0
     letters = "IVXLCDM"
     roman = {
         "I": 1, "V": 5, "X": 10,
